@@ -83,13 +83,7 @@ Sistema backend enfocado en arquitectura de servicios:
 - Mejorar la arquitectura de microservicios
 - Implementar buenas prácticas de clean code
 - Aprender integración con servicios en la nube
-
----
-
-## 📊 Estadísticas
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight)
-
+  
 ---
 
 ## 📫 Contacto
